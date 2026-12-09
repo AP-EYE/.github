@@ -2,15 +2,15 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ap-eye-banner-dark.png">
     <source media="(prefers-color-scheme: light)" srcset="./assets/ap-eye-banner-light.png">
-    <img src="./assets/ap-eye-banner-light.png" width="100%" alt="AP-EYE · API Security Research · CCIT-2">
+    <img src="./assets/ap-eye-banner-light.png" width="100%" alt="AP-EYE · API Security">
   </picture>
 </p>
 
 <h1 align="center">누가 이 API의 데이터를 볼 수 있는가?</h1>
 
 <p align="center">
-  AP-EYE는 <strong>API 트래픽을 관찰해 접근 권한 문제를 찾는 보안 플랫폼</strong>입니다.<br>
-  읽기 API에서 요청자와 데이터 소유자, 접근 정책을 대조해 볼 수 있도록 돕습니다.
+  AP-EYE는 <strong>API 트래픽을 관찰해 객체 수준 인가 취약점(BOLA, Broken Object Level Authorization)을 탐지하는 보안 플랫폼</strong>입니다.<br>
+  읽기 API에서 요청자·데이터 소유자·접근 정책을 대조해 권한이 없는 데이터 조회가 있었는지 확인합니다.
 </p>
 
 <p align="center">
@@ -30,7 +30,7 @@
 
 ## Project Team
 
-<p align="center">중부대학교 정보보호학전공 캡스톤 팀 <strong>CCIT-2</strong></p>
+<p align="center">중부대학교 정보보안SW융합전공 <strong>AP-EYE</strong></p>
 
 <table align="center">
 <tr>
