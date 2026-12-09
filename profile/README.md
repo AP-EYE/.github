@@ -9,8 +9,8 @@
 <h1 align="center">누가 이 API의 데이터를 볼 수 있는가?</h1>
 
 <p align="center">
-  AP-EYE는 API 트래픽에서 <strong>요청자·객체·접근 정책</strong>의 근거를 연결하는<br>
-  CCIT-2의 공개 캡스톤 연구 프로젝트입니다. 현재 집중 범위는 <strong>읽기 BOLA</strong>입니다.
+  AP-EYE는 <strong>API 트래픽을 관찰해 접근 권한 문제를 찾는 보안 플랫폼</strong>입니다.<br>
+  읽기 API에서 요청자와 데이터 소유자, 접근 정책을 대조해 볼 수 있도록 돕습니다.
 </p>
 
 <p align="center">
@@ -22,26 +22,47 @@
 
 ---
 
-## AP-EYE가 보는 것
+## AP-EYE가 하는 일
 
-API가 `200 OK`를 반환했다는 사실만으로는 권한 위반을 판단할 수 없습니다.
-실제로 반환된 객체를 **누가 요청했고, 어떤 조건에서 볼 수 있는지** 확인해야 합니다.
-
-1. **수집 · 목록화**: 관측된 API 요청·응답을 정리하고, 관련 요청을 세션으로 연결합니다.
-2. **1차 선별**: 규칙과 모델로 추가 검토할 요청을 추립니다. **후보 선별은 취약점 확정이 아닙니다.**
-3. **2차 근거 검토**: 요청자·객체 소유자·액세스 정책을 대조합니다. 근거가 부족하면 정상으로 넘기지 않고 보류합니다.
-
-## 어디서 시작할까요?
-
-| 궁금한 것 | 바로가기 |
-| --- | --- |
-| 코드를 보거나 개발에 참여하고 싶어요 | [workspace 저장소](https://github.com/AP-EYE/workspace) · [기여 가이드](https://github.com/AP-EYE/workspace/blob/develop/CONTRIBUTING.md) |
-| 구성 요소가 어떻게 연결되는지 보고 싶어요 | [아키텍처 문서](https://github.com/AP-EYE/workspace/blob/develop/arch/architecture.md) |
-| 시연 환경과 확인 범위를 알고 싶어요 | [통합 서비스 가이드](https://github.com/AP-EYE/workspace/blob/develop/docs/service-guide.md) |
-| 연구 결과와 한계를 확인하고 싶어요 | [연구 문서 색인](https://github.com/AP-EYE/workspace/tree/develop/docs) · [VulnShop 독립 평가 기록](https://github.com/AP-EYE/workspace/blob/develop/docs/research/2026-11-27-vulnshop-ml-evaluation/README.md) |
-
-> **연구 프로젝트입니다.** 통제된 시나리오에서 나온 결과는 실제 운영 환경이나 여러 앱에서의 성능을 보장하지 않습니다.
+1. **API 목록화**: 관측된 요청과 응답을 정리하고, 관련 요청을 세션으로 연결합니다.
+2. **의심 요청 선별**: 규칙과 모델로 추가 검토가 필요한 요청을 추립니다.
+3. **접근 근거 확인**: 요청자·객체 소유자·접근 정책을 대조합니다. 근거가 부족한 경우는 보류합니다.
 
 ## Project Team
 
-중부대학교 정보보호학전공 캡스톤 팀 **CCIT-2**. [GitHub 기여 내역](https://github.com/AP-EYE/workspace/graphs/contributors)
+<p align="center">중부대학교 정보보호학전공 캡스톤 팀 <strong>CCIT-2</strong></p>
+
+<table align="center">
+<tr>
+  <td align="center" width="170">
+    <a href="https://github.com/J4EH00N">
+      <img src="https://github.com/J4EH00N.png?size=192" width="96" height="96" alt="심재훈 GitHub 프로필 사진"><br>
+      <strong>심재훈</strong>
+    </a><br>
+    <sub><strong>PM</strong></sub>
+  </td>
+  <td align="center" width="170">
+    <a href="https://github.com/kkaturi14">
+      <img src="https://github.com/kkaturi14.png?size=192" width="96" height="96" alt="곽민경 GitHub 프로필 사진"><br>
+      <strong>곽민경</strong>
+    </a><br>
+    <sub><strong>PA</strong></sub>
+  </td>
+  <td align="center" width="170">
+    <a href="https://github.com/h34hg0">
+      <img src="https://github.com/h34hg0.png?size=192" width="96" height="96" alt="임성빈 GitHub 프로필 사진"><br>
+      <strong>임성빈</strong>
+    </a><br>
+    <sub><strong>PA</strong></sub>
+  </td>
+  <td align="center" width="170">
+    <a href="https://github.com/yangyu0330">
+      <img src="https://github.com/yangyu0330.png?size=192" width="96" height="96" alt="양유상 GitHub 프로필 사진"><br>
+      <strong>양유상</strong>
+    </a><br>
+    <sub><strong>PA</strong></sub>
+  </td>
+</tr>
+</table>
+
+<p align="center"><sub>프로필 사진이나 이름을 클릭하면 각 팀원의 GitHub로 이동합니다.</sub></p>
