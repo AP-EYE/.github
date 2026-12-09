@@ -9,7 +9,8 @@
 <h1 align="center">누가 이 API의 데이터를 볼 수 있는가?</h1>
 
 <p align="center">
-  AP-EYE는 <strong>읽기 API의 객체 수준 인가 취약점(BOLA)을 놓치는 경우를 줄이기 위해, 의심 요청을 로컬 LLM으로 한 번 더 분석하는 API 보안 플랫폼</strong>입니다.
+  AP-EYE는 읽기 API에서 <strong>객체 수준 인가 취약점(BOLA)</strong>을 놓치는 경우를 줄이고자 합니다.<br>
+  이를 위해 <strong>로컬 LLM</strong>으로 의심 요청을 한 번 더 분석합니다.
 </p>
 
 <p align="center">
